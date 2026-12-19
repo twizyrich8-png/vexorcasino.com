@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VEXOR CASINO</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #080b12;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 8%;
+  border-bottom: 1px solid #202735;
+}
+.logo {
+  font-size: 27px;
+  font-weight: 900;
+  color: #25b8ff;
+}
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  margin-left: 24px;
+}
+.hero {
+  text-align: center;
+  padding: 110px 20px;
+  background: radial-gradient(ellipse, #123b58, #080b12 70%);
+}
+.hero h1 { font-size: clamp(40px, 7vw, 75px); margin: 0; }
+.hero p { color: #aab8ca; font-size: 18px; }
+.button {
+  display: inline-block;
+  background: #168ee5;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+}
+section { padding: 55px 8%; text-align: center; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+.card {
+  background: #111b2b;
+  border: 1px solid #26364c;
+  padding: 35px 20px;
+  border-radius: 16px;
+}
+.card h3 { color: #28b8ff; }
+footer {
+  padding: 30px;
+  text-align: center;
+  color: #8290a2;
+  border-top: 1px solid #202735;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">VEXOR CASINO</div>
+  <nav>
+    <a href="#home">Главная</a>
+    <a href="#games">Игры</a>
+    <a href="#about">О проекте</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+  <h1>VEXOR CASINO</h1>
+  <p>Добро пожаловать в мир развлечений</p>
+  <a href="#games" class="button">Смотреть каталог</a>
+</div>
+
+<section id="games">
+  <h2>Наш каталог</h2>
+  <p>Демонстрационные разделы игрового проекта</p>
+  <div class="cards">
+    <div class="card">
+      <h3>🎰 Слоты</h3>
+      <p>Каталог демонстрационных игр</p>
+    </div>
+    <div class="card">
+      <h3>🎲 Настольные игры</h3>
+      <p>Информация об игровых режимах</p>
+    </div>
+    <div class="card">
+      <h3>⭐ Новинки</h3>
+      <p>Последние обновления проекта</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>О VEXOR CASINO</h2>
+  <p>Тестовая версия сайта для демонстрации дизайна и интерфейса.</p>
+  <p>Реальные ставки, платежи и денежные операции не поддерживаются.</p>
+</section>
+</main>
+
+<footer>
+  © 2026 VEXOR CASINO — Demo Project
+</footer>
+
+</body>
+</html>
